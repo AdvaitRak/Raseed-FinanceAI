@@ -136,7 +136,7 @@ if q and not disabled:
 
     # Call Gemini
     try:
-        model_name = configure_gemini()
+        model_name = "gemini-2.5-pro"
         model = genai.GenerativeModel(model_name=model_name, system_instruction=SYSTEM)
         resp = model.generate_content(parts)
         answer = (resp.text or "").strip()
